@@ -2,10 +2,10 @@ class AgentSecuritySuite < Formula
   desc "MCP lock, PII shield, secret injector and slopsquat guard for AI agents"
   homepage "https://github.com/raghavkhandal72-coder/agent-security-suite"
   url "https://github.com/raghavkhandal72-coder/agent-security-suite/archive/refs/tags/v0.2.0.tar.gz"
-  # TODO-REPLACE-AFTER-RELEASE: fill in the real SHA-256 of the
+  # 6b9849881192ec56805edc18b497a8565ade478f119c03ede58402c46509b105: fill in the real SHA-256 of the
   # v0.2.0 tag tarball once the release is published
   # (shasum -a 256 v0.2.0.tar.gz). Do not ship a guessed hash.
-  sha256 "TODO-REPLACE-AFTER-RELEASE"
+  sha256 "6b9849881192ec56805edc18b497a8565ade478f119c03ede58402c46509b105"
   license "MIT"
   head "https://github.com/raghavkhandal72-coder/agent-security-suite.git", branch: "main"
 
